@@ -1,0 +1,12 @@
+{
+  "chatAgents": {
+    "playwright": {
+      "name": "Playwright Test",
+      "description": "UI Test Generator",
+      "initialization": {
+        "type": "server",
+        "id": "playwright-test"
+      }
+    }
+  }
+}

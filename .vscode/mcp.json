@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "playwright-test": {
+      "type": "stdio",
+      "command": "npx playwright run-server"
+    }
+  }
+}
